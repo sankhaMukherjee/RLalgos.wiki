@@ -1,8 +1,16 @@
 # Overall folder structure
 
-## Overview
+- [Background](#background)
+- [Overview](#overview)
+- [The functional abstraction](#the-functional-abstraction)
+    - [Software Engineering abstraction](#software-engineering-abstraction)
+    - [Data Science abstraction](https://github.com/sankhaMukherjee/RLalgos/wiki/The-Data-Science-Abstraction)
+
+## Background
 
 The repository is divided into an overall folder structure. It might be a little confusing in the beginning. However, once one has understood the overall structure of how the code is arranged, it will be significantly easier for a user to generate and test programs in a reliable manner. This is created using the [myCutter](https://github.com/sankhaMukherjee/myCutter) cookiecutter. Inspiration was obtained from several other [cookiecutters](https://github.com/audreyr/cookiecutter) within the original project.
+
+## Overview
 
 The overall folder structure is shown below. Each section will be expounded upon within their own subsections. However, we would like to begin by looking into how the program is structured in general. 
 
@@ -50,45 +58,16 @@ The folder structure revolves around a set of functional abstractions. These are
 - software engineering abstractions, and 
 - data science abstractions
 
-Data science abstractions are slightly more abstract and have their [own page](https://github.com/sankhaMukherjee/RLalgos/wiki/The-Data-Science-Abstraction)
+### Software Engineering abstraction
 
+Software Engineering comprises of a number of standard methods that allow you to write reliable code. Typically there are four main aspects of software engineering that will be covered here:
 
+- logging
+- Unit testing
+- API generation
+- Virtual Environment maintenance 
+- version control  
 
+### Data Science Abstraction
 
-
-## `config`
-
-Config comprises of 
-
-```
-├── bin
-├── config
-│   └── modules
-├── docs
-├── env
-├── installers
-│   ├── gym
-│   └── python
-├── models
-├── notebooks
-├── results
-├── src
-│   ├── lib
-│   │   ├── agents
-│   │   ├── argParsers
-│   │   ├── databaseIO
-│   │   ├── envs
-│   │   ├── resultGraph
-│   │   ├── rl
-│   │   ├── testLib
-│   │   └── utils
-│   ├── logs
-│   └── modules
-│       ├── displayResults
-│       ├── DQNagent
-│       ├── module1
-│       ├── playAgent
-│       ├── testAgents
-│       └── tests
-└── tests
-```
+Data science abstractions are slightly more abstract and have their [own page](https://github.com/sankhaMukherjee/RLalgos/wiki/The-Data-Science-Abstraction). 
