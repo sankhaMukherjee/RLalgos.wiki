@@ -3,8 +3,8 @@
 - [Background](#background)
 - [Overview](#overview)
 - [The functional abstraction](#the-functional-abstraction)
-    - [Software Engineering abstraction](#software-engineering-abstraction)
     - [Data Science abstraction](https://github.com/sankhaMukherjee/RLalgos/wiki/The-Data-Science-Abstraction)
+    - [Software Engineering abstraction](#software-engineering-abstraction)
 
 ## Background
 
@@ -58,7 +58,25 @@ The folder structure revolves around a set of functional abstractions. These are
 - software engineering abstractions, and 
 - data science abstractions
 
+### Data Science Abstraction
+
+Details of the Data Science abstraction lie in their [own page](https://github.com/sankhaMukherjee/RLalgos/wiki/The-Data-Science-Abstraction). 
+
+The Data Science abstraction is what empowers the user in generating various tests, and deploying them quickly, and yet maintain a reasonable structure that will allow multiple users to meaningfully collaborate using different tests of their own. The most important of the functional forms revolves around the idea of `modules`. These are *functionally independent* units of code that should be executed at any one time. Examples of such functional abstractions are:
+
+- downloading data
+- cleaning data
+- Database ETL for a particular task
+- training a particular model
+- visualizing the results of a particular model
+- plotting comparative results of many models
+- generating graphs for reports
+
+Notice that not only are these tasks independent, they are typically something that you would not want to repeat every single time you run a particular program. 
+
 ### Software Engineering abstraction
+
+Details of the Software Engineering abstractions may be found in their [own layer](https://github.com/sankhaMukherjee/RLalgos/wiki/Software-Engineering-abstraction).
 
 Software Engineering comprises of a number of standard methods that allow you to write reliable code. Typically there are four main aspects of software engineering that will be covered here:
 
@@ -68,6 +86,3 @@ Software Engineering comprises of a number of standard methods that allow you to
 - Virtual Environment maintenance 
 - version control  
 
-### Data Science Abstraction
-
-Data science abstractions are slightly more abstract and have their [own page](https://github.com/sankhaMukherjee/RLalgos/wiki/The-Data-Science-Abstraction). 
