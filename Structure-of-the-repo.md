@@ -45,17 +45,16 @@ One line descriptions of the programming structure is as follows:
 
 ## The functional abstraction
 
-The folder structure revolves around a set of functional abstractions. These are discussed next. The function form is what empowers the user in generating various tests, and deploying them quickly. The most important of the functional forms revolves around the idea of `modules`. These are *functionally independent* units of code that should be executed at any one time. Examples of such functional abstractions are:
+The folder structure revolves around a set of functional abstractions. These are discussed next. Functional abstractions encompass two disparate areas:
 
-- downloading data
-- cleaning data
-- Database ETL for a particular task
-- training a particular model
-- visualizing the results of a particular model
-- plotting comparative results of many models
-- generating graphs for reports
+- software engineering abstractions, and 
+- data science abstractions
 
-Notice that not only are these tasks independent, they are typically something that you would not want to repeat every single time you run a particular program. 
+Data science abstractions are slightly more abstract and have their [own page](https://github.com/sankhaMukherjee/RLalgos/wiki/The-Data-Science-Abstraction)
+
+
+
+
 
 ## `config`
 
