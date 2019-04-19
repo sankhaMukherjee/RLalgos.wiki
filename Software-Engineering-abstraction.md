@@ -9,15 +9,19 @@ Software Engineering comprises of a number of standard methods that allow you to
 
 Each of these will be detailed in the following paragraphs
 
-## Logging
+## 1. Logging
 
 Logging is an essential feature of long-running programs. This abstraction comes with a library that makes logging very easy. This system uses the standard system [logger](https://docs.python.org/3/library/logging.html), which is converted into a set of decorators for meaningful use. The library is located in `src\logs\logDecorator.py` file and comprises of two decorators. You will typically only need one of these called `log(base)`. 
 
-### Logger Configuration
+### 1.1. Logger Configuration
 
-Details of the configuration may be found [here](wiki/Logging-Configuration)
+The logging module will allow you too preconfigure logs so that they can either go to the standard output, or to an auto-generated log file, or to a preconfigured [logstash](https://www.elastic.co/products/logstash) server which can later be organized through the [ELK stack](https://www.elastic.co/).
 
-### Using the logger
+In its default configuration, it is going to save logs into a newly generated log file within the `src\logs` folder. 
+
+Details of the configuration may be found [[here|Logging-Configuration]].
+
+### 1.2. Using the logger
 
 A simple example of its use is shown in the snippet below. You would load
 
