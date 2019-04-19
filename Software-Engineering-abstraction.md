@@ -45,6 +45,6 @@ def simpleTestFunction(logger, a, b):
 ```
 For calling this function, simply call it like `simpleTestFunction(4, 3)`. You do not need to bother passing  the logger as it will be supplied by the decorator.
 
+### 1.3. Checking Logs
 
-
-
+In its most basic configuration, logs are generated within log files within the `src/logs` folder in the with filenames generated from the timestamp in the format `YYYY-mm-dd--HH-MM-SS.log`. Hence, the log for the last run will correspond to the latest date. You can always get this file with `ls logs/*.log 2> /dev/null | sort | tail -n1`, and `cat` this file. Alternatively, within the `src` folder, type `make checkLog`. This will `cat` the contents of the latest log file, from which you can `grep` meaningful items. 
