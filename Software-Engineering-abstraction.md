@@ -23,9 +23,7 @@ Details of the configuration may be found [[here|Logging-Configuration]].
 
 ### 1.2. Using the logger
 
-A simple example of its use is shown in the snippet below. You would load
-
-
+A simple example of its use is shown in the snippet below. It is used by decorating a function that you would want to log by providing a string to the function. The logger adds information about the fact that the function has been called at what time and passes a `logging.logger` instance into the function as the first element of the function, which can be used for logging other events within the function. 
 
 ```python
 from logs import logDecorator as lD
@@ -45,8 +43,8 @@ def simpleTestFunction(logger, a, b):
 
     return result
 ```
+For calling this function, simply call it like `simpleTestFunction(4, 3)`. You do not need to bother passing  the logger as it will be supplied by the decorator.
 
-It is used by decorating a function that you would want to log by providing a string to the function. The logger adds information about the fact that the function has been called at what time and passes a `logging.logger` instance into the program. 
 
 
 
