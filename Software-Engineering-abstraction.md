@@ -2,10 +2,10 @@
 Software Engineering comprises of a number of standard methods that allow you to write reliable code. Typically there are four main aspects of software engineering that will be covered here:
 
 - logging
-- [Unit testing](#unit-testing)
-- API generation
+- Unit Testing
+- API Generation
 - Virtual Environment maintenance 
-- version control  
+- Version Control  
 
 Each of these will be detailed in the following paragraphs
 
@@ -84,3 +84,11 @@ collected 2 items
 For generating the API, type `make doc` in the `src` folder. This will generate HTML documentation within the `docs/_build/html` folder.
 
 You are highly encouraged to generate proper doc strings for all your code. Please remember to add documentation of new modules and libraries in the `__init__.py` functions within each folder.
+
+## 4. Virtual Environment maintenance 
+
+This project framework uses `venv` for maintaining virtual environments. It will typically not push the virtual  environment to Github. You will be required to generate a fresh copy of the virtual environment on every machine on which this repository is cloned. This is especially true for CUDA related issues wherein the installation of CUDA drivers varies significantly between machines. 
+
+For generating a fresh copy of the virtual environment, type `make firstRun` on the home folder. This will generate the `\env` folder within your project folder and install the required libraries based upon your system. On an Apple computer, it is practically impossible to install the GPU versions of TensorFlow and PyTorch and for these, please consider uninstalling these and installing the CPU versions. 
+
+Current library requirements are present within the file `requirements.txt`
