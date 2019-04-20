@@ -77,4 +77,10 @@ collected 2 items
 
 ======================================= 2 passed in 0.05 seconds =======================================
 ```
+## 3. API Generation
 
+[Sphinx](http://www.sphinx-doc.org/en/master/index.html) is used for generating documentation for the project. In particular the [Autodoc](http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html) extension allows the generation of API documentation directly from doc strings present within the different files. 
+
+For generating the API, type `make doc` in the `src` folder. This will generate HTML documentation within the `docs/_build/html` folder.
+
+You are highly encouraged to generate proper doc strings for all your code. Please remember to add documentation of new modules and libraries in the `__init__.py` functions within each folder.
