@@ -112,5 +112,26 @@ def main(logger, resultsDict):
 
 Note that this function has a `main()` function that is called when the module is executed. It has access to a dictionary that parses various command line arguments and passes it inside the module as `resultsDict`. In this particular moodule, the `main()` function calls a single function. However, in a more realistic situation, the module will be used for completing a more meaningful task, such as downloading data, doing some form if ETL, etc.
 
+## Executing `module1`:
 
-`module1` comes prepackaged with the project structure so that one can simply activate the virtual environment, turn on `module1` and run `module1`. To do this, 
+`module1` comes prepackaged with the project structure so that one can simply activate the virtual environment, turn on `module1` and run `module1`. To do this, first make sure that the `execute` is set to `true` for `module1` within the `config\modules.json` file. Then, turn on the virtual environment for the project (see [here](wiki/Software-Engineering-abstraction) for details), change to the `src` folder, and type `make run`.
+
+You should see the following result:
+
+```bash
+(env) $ make run                                                           
+../bin/run.sh
+Logging level taking from the config file: INFO
+==============================
+Main function of module 1
+==============================
+We get a copy of the result dictionary over here ...
+{'config': {'logging': {'specs': {'file': {},
+                                  'logstash': {'todo': False},
+                                  'stdout': {'todo': False}}}},
+ 'dqnAgent': {}}
+We are in module 1
+Getting out of Module 1
+------------------------------
+Errors:
+```
