@@ -84,5 +84,4 @@ Software Engineering comprises of a number of standard methods that allow you to
 - Unit testing
 - API generation
 - Virtual Environment maintenance 
-- version control  
 
