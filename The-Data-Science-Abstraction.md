@@ -114,7 +114,7 @@ Note that this function has a `main()` function that is called when the module i
 
 ## Executing `module1`:
 
-`module1` comes prepackaged with the project structure so that one can simply activate the virtual environment, turn on `module1` and run `module1`. To do this, first make sure that the `execute` is set to `true` for `module1` within the `config\modules.json` file. Then, turn on the virtual environment for the project (see [here](wiki/Software-Engineering-abstraction) for details), change to the `src` folder, and type `make run`.
+`module1` comes prepackaged with the project structure so that one can simply activate the virtual environment, turn on `module1` and run `module1`. To do this, first make sure that the `execute` is set to `true` for `module1` within the `config\modules.json` file. Then, turn on the virtual environment for the project (see [here](Software-Engineering-abstraction) for details), change to the `src` folder, and type `make run`.
 
 You should see the following result:
 
