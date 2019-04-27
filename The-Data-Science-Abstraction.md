@@ -122,9 +122,6 @@ You should see the following result:
 (env) $ make run                                                           
 ../bin/run.sh
 Logging level taking from the config file: INFO
-==============================
-Main function of module 1
-==============================
 We get a copy of the result dictionary over here ...
 {'config': {'logging': {'specs': {'file': {},
                                   'logstash': {'todo': False},
