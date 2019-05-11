@@ -3,7 +3,7 @@ The reinforcement algorithm repository consists of a number of different items t
 ## Overview
 1. Installation
 2. Getting Started
-    1. [Structure of the repo](https://github.com/sankhaMukherjee/RLalgos/wiki/Structure-of-the-repo)
+    1. [Structure of the repo](./Structure-of-the-repo)
 3. User Guide
     1. [Environments](./Environments)
     2. Memory Buffers
