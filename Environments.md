@@ -5,7 +5,7 @@ There are two environments come with the program:
  - [OpenAI Gym](https://gym.openai.com/)
  - [Unity](https://unity3d.com/machine-learning)
 
-These are very similar. However, they way in which they are used is very different. Hence a wrapper utility is provided which will be used for converting the environments into something that is easy to use. These are [`envGym`](../blob/master/src/lib/envs/envGym.py) and [`envUnity`](../blob/master/src/lib/envs/envUnity.py)
+These are very similar. However, they way in which they are used is very different. Hence a wrapper utility is provided which will be used for converting the environments into something that is easy to use. These are [`envGym`](../blob/master/src/lib/envs/envGym.py) and [`envUnity`](../blob/master/src/lib/envs/envUnity.py) respectively.
 
 ## OpenAI Gym
 
