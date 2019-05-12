@@ -5,6 +5,8 @@ There are two environments come with the program:
  - [OpenAI Gym](https://gym.openai.com/)
  - [Unity](https://unity3d.com/machine-learning)
 
+These are very similar. However, they way in which they are used is very different. Hence a wrapper utility is provided which will be used for converting the environments into something that is easy to use. These are [`envGym`](../blob/master/src/lib/envs/envGym.py) and [`envUnity`](../blob/master/src/lib/envs/envUnity.py)
+
 ## OpenAI Gym
 
 OpenAI Gym is the default set of environments that can be used for training your models. The gym library has to be cloned to your folder and installed separately. This is done in the file [vEnv.sh](../blob/master/bin/vEnv.sh). This clones the [gym environment](https://github.com/openai/gym) and installs that in the current virtual environment.
