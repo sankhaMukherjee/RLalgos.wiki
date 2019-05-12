@@ -1,3 +1,17 @@
-Environments come with the program. Some of them are associated with OpenAI.
+## Overview
 
-A description of the [OpenAI Gym](https://gym.openai.com/) environment, and how to run it is shown in this [Notebook](https://github.com/sankhaMukherjee/RLalgos/blob/master/notebooks/Environments%20-%20OpenAI.ipynb).
+There are two environments come with the program:
+
+ - [OpenAI Gym](https://gym.openai.com/)
+ - [Unity](https://unity3d.com/machine-learning)
+
+## OpenAI Gym
+
+OpenAI Gym is the default set of environments that can be used for training your models. The gym library has to be cloned to your folder and installed separately. This is done in the file [vEnv.sh](../blob/master/bin/vEnv.sh). This clones the [gym environment](https://github.com/openai/gym) and installs that in the current virtual environment.
+
+A description of the [OpenAI Gym](https://gym.openai.com/) environment, and how to use it is shown in this [Notebook](https://github.com/sankhaMukherjee/RLalgos/blob/master/notebooks/Environments%20-%20OpenAI.ipynb).
+
+## Unity
+
+Binaries for installing the Unity environment are present in the [`installers/python`](../tree/master/installers) folder
+
