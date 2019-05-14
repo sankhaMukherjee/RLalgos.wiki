@@ -17,7 +17,7 @@ These are very similar. However, they way in which they are used is very differe
 ...
 ```
 
-## OpenAI Gym
+## OpenAI Gym and [`envGym`](../blob/master/src/lib/envs/envGym.py)
 
 OpenAI Gym is the default set of environments that can be used for training your models. The gym library has to be cloned to your folder and installed separately. This is done in the file [vEnv.sh](../blob/master/bin/vEnv.sh). This clones the [gym environment](https://github.com/openai/gym) and installs that in the current virtual environment.
 
