@@ -60,7 +60,7 @@ The folder structure revolves around a set of functional abstractions. These are
 
 ### Data Science Abstraction
 
-Details of the Data Science abstraction lie in their [own page](https://github.com/sankhaMukherjee/RLalgos/wiki/The-Data-Science-Abstraction). 
+Details of the Data Science abstraction lie in their [own page](./The-Data-Science-Abstraction). 
 
 The Data Science abstraction is what empowers the user in generating various tests, and deploying them quickly, and yet maintain a reasonable structure that will allow multiple users to meaningfully collaborate using different tests of their own. The most important of the functional forms revolves around the idea of `modules`. These are *functionally independent* units of code that should be executed at any one time. Examples of such functional abstractions are:
 
