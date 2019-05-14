@@ -80,13 +80,13 @@ collected 2 items
 
 [Sphinx](http://www.sphinx-doc.org/en/master/index.html) is used for generating documentation for the project. In particular the [Autodoc](http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html) extension allows the generation of API documentation directly from doc strings present within the different files. 
 
-For generating the API, type `make doc` in the `src` folder. This will generate HTML documentation within the `docs/_build/html` folder.
+For generating the API, type `make doc` in the [`src`](../blob/master/src) folder. This will generate HTML documentation within the `docs/_build/html` folder.
 
 You are highly encouraged to generate proper doc strings for all your code. Please remember to add documentation of new modules and libraries in the `__init__.py` functions within each folder.
 
 ## 4. Virtual Environment maintenance 
 
-This project framework uses `venv` for maintaining virtual environments. It will typically not push the virtual  environment to Github. You will be required to generate a fresh copy of the virtual environment on every machine on which this repository is cloned. This is especially true for CUDA related issues wherein the installation of CUDA drivers varies significantly between machines. 
+This project framework uses [`venv`](https://docs.python.org/3/library/venv.html) for maintaining virtual environments. It will typically not push the virtual  environment to Github. You will be required to generate a fresh copy of the virtual environment on every machine on which this repository is cloned. This is especially true for CUDA related issues wherein the installation of CUDA drivers varies significantly between machines. 
 
 For generating a fresh copy of the virtual environment, type `make firstRun` on the home folder. This will generate the `\env` folder within your project folder and install the required libraries based upon your system. On an Apple computer, it is practically impossible to install the GPU versions of TensorFlow and PyTorch and for these, please consider uninstalling these and installing the CPU versions. 
 
