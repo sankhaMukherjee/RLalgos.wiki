@@ -86,8 +86,12 @@ You are highly encouraged to generate proper doc strings for all your code. Plea
 
 ## 4. Virtual Environment maintenance 
 
-This project framework uses [`venv`](https://docs.python.org/3/library/venv.html) for maintaining virtual environments. It will typically not push the virtual  environment to Github. You will be required to generate a fresh copy of the virtual environment on every machine on which this repository is cloned. This is especially true for CUDA related issues wherein the installation of CUDA drivers varies significantly between machines. 
+This project framework uses [`venv`](https://docs.python.org/3/library/venv.html) for maintaining virtual environments. Please familiarize yourself with [`venv`](https://docs.python.org/3/library/venv.html) before working with this repository. You do not want to contaminate your system python while working with this repository.
+
+For activating your virtual environment, type `source env/bin/activate` in [bash](https://www.gnu.org/software/bash/) or `source env/bin/activate.fish` if you are using the [fish](https://fishshell.com/) shell.
+
+Git commits will typically not push the virtual  environment to Github. You will be required to generate a fresh copy of the virtual environment on every machine on which this repository is cloned. This is especially true for CUDA related issues wherein the installation of CUDA drivers varies significantly between machines. 
 
 For generating a fresh copy of the virtual environment, type `make firstRun` on the home folder. This will generate the `\env` folder within your project folder and install the required libraries based upon your system. On an Apple computer, it is practically impossible to install the GPU versions of TensorFlow and PyTorch and for these, please consider uninstalling these and installing the CPU versions. 
 
-Current library requirements are present within the file `requirements.txt`
+Current library requirements are present within the file `requirements.txt`. Each time a new library is installed within this virtual environment, consider updating the `requirements.txt` file. 
