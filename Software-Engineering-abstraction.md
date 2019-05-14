@@ -10,7 +10,7 @@ Each of these will be detailed in the following paragraphs
 
 ## 1. Logging
 
-Logging is an essential feature of long-running programs. This abstraction comes with a library that makes logging very easy. This system uses the standard system [logger](https://docs.python.org/3/library/logging.html), which is converted into a set of decorators for meaningful use. The library is located in [`src\logs\logDecorator.py`](../blob/master/src/logs/logDecorator.py) file and comprises of two decorators. You will typically only need one of these called `log(base)`. (../blob/35f4cdaeed427e723d06371894b460c93aae4d07/src/logs/logDecorator.py#L7)
+Logging is an essential feature of long-running programs. This abstraction comes with a library that makes logging very easy. This system uses the standard system [logger](https://docs.python.org/3/library/logging.html), which is converted into a set of decorators for meaningful use. The library is located in [`src\logs\logDecorator.py`](../blob/master/src/logs/logDecorator.py) file and comprises of two decorators. You will typically only need one of these called [`log(base)`](../blob/35f4cdaeed427e723d06371894b460c93aae4d07/src/logs/logDecorator.py#L7).
 
 ### 1.1. Logger Configuration
 
