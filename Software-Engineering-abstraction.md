@@ -88,7 +88,9 @@ You are highly encouraged to generate proper doc strings for all your code. Plea
 
 This project framework uses [`venv`](https://docs.python.org/3/library/venv.html) for maintaining virtual environments. Please familiarize yourself with [`venv`](https://docs.python.org/3/library/venv.html) before working with this repository. You do not want to contaminate your system python while working with this repository.
 
-For activating your virtual environment, type `source env/bin/activate` in [bash](https://www.gnu.org/software/bash/) or `source env/bin/activate.fish` if you are using the [fish](https://fishshell.com/) shell.
+> Note: 
+>  - For activating your virtual environment, type `source env/bin/activate` in [bash](https://www.gnu.org/software/bash/) or `source env/bin/activate.fish` if you are using the [fish](https://fishshell.com/) shell.
+>  - For deactivating, just type `deactivate` in your shell
 
 Git commits will typically not push the virtual  environment to Github. You will be required to generate a fresh copy of the virtual environment on every machine on which this repository is cloned. This is especially true for CUDA related issues wherein the installation of CUDA drivers varies significantly between machines. 
 
