@@ -18,7 +18,7 @@ The logging module will allow you too preconfigure logs so that they can either 
 
 In its default configuration, it is going to save logs into a newly generated log file within the `src\logs` folder. 
 
-Details of the configuration may be found [here](./Logging-Configuration) [[here|Logging-Configuration]].
+Details of the configuration may be found [here](./Logging-Configuration).
 
 ### 1.2. Using the logger
 
@@ -52,7 +52,7 @@ In its most basic configuration, logs are generated within log files within the 
 Unit testing is useful for making sure that changes to one part of the program does not affect another part of the program. Unit testing is supported in this framework using [`pytest`](https://docs.pytest.org/en/latest/). 
 
 ### 2.1. Running tests
-Unit testing routines should be placed in the `tests` folder. An example is provided in the `tests/test_simpleLib.py` file. They have a couple of very simple rules.  
+Unit testing routines should be placed in the [`tests`](../blob/master/tests) folder. An example is provided in the [`tests/test_simpleLib.py`](../blob/master/tests/test_simpleLib.py) file. They have a couple of very simple rules.  
 
 1. The name of a test file should start with `test_`, and 
 2. The name of a testing function should start with `test_`
@@ -61,7 +61,7 @@ Refer to the [pytest](https://docs.pytest.org/en/latest/contents.html#toc) ducum
 
 ### 2.2. Running tests
 
-The framework comes built with a single test file `tests/test_simpleLib.py` with two test functions within it. For running the tests, go to the `src` folder and run the command `make run`. You will see that two tests would have run successfully.
+The framework comes built with a single test file [`tests/test_simpleLib.py`](../blob/master/tests/test_simpleLib.py) with two test functions within it. For running the tests, go to the [`src`](../blob/master/src) folder and run the command `make run`. You will see that two tests would have run successfully.
 
 ```bash
 $ make test
