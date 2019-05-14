@@ -18,7 +18,7 @@ The logging module will allow you too preconfigure logs so that they can either 
 
 In its default configuration, it is going to save logs into a newly generated log file within the `src\logs` folder. 
 
-Details of the configuration may be found [[here|Logging-Configuration]].
+Details of the configuration may be found [here](./Logging-Configuration) [[here|Logging-Configuration]].
 
 ### 1.2. Using the logger
 
