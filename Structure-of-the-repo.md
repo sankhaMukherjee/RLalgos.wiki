@@ -76,7 +76,7 @@ Notice that not only are these tasks independent, they are typically something t
 
 ### Software Engineering abstraction
 
-Details of the Software Engineering abstractions may be found in their [own layer](./Software-Engineering-abstraction).
+Details of the Software Engineering abstractions may be found in their [own page](./Software-Engineering-abstraction).
 
 Software Engineering comprises of a number of standard methods that allow you to write reliable code. Typically there are four main aspects of software engineering that will be covered here:
 
