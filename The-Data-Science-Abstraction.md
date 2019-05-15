@@ -19,7 +19,7 @@ For this reason a `module` system is generated within the code. This will allow 
 - A module folder
 - A python file within the folder that will be dynamically loaded if necessary
 - A `main()` function within this folder that will be called after loading the module
-- A `config\module.json` config file that will be used to determine which modules should be run. Optionally, the modules to be run can be specified by command line parameters. More on this later. 
+- A [`config\module.json`](../blob/master/config/modules.json) config file that will be used to determine which modules should be run. Optionally, the modules to be run can be specified by command line parameters. More on this later. 
 
 Overall, within the project, the module system comprises of the following files/folder structure. Here one can see three modules: `module1`, `anotherModule`, and `yetAnotherModule`. Of course, you would want to provide meaningful names to the different modules.
 
