@@ -47,7 +47,7 @@ In this structure
             └── yetAnotherModule.py
 ```
 
-## Structure of [`modules.json`]((../blob/master/config/modules.json))
+## Structure of [`modules.json`](../blob/master/config/modules.json)
 
 [`config/modules.json`](../blob/master/config/modules.json) comprises of the list of modules that are available. This JSON file needs to be updated every time a new module is created. For the folder structure shown above, the module structure will look like the following:
 
