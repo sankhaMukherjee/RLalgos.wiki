@@ -47,9 +47,9 @@ In this structure
             └── yetAnotherModule.py
 ```
 
-## Structure of `modules.json`
+## Structure of [`modules.json`]((../blob/master/config/modules.json))
 
-`config/modules.json` comprises of the list of modules that are available. This JSON file needs to be updated every time a new module is created. For the folder structure shown above, the module structure will look like the following:
+[`config/modules.json`](../blob/master/config/modules.json) comprises of the list of modules that are available. This JSON file needs to be updated every time a new module is created. For the folder structure shown above, the module structure will look like the following:
 
 ```javascript
 [
@@ -83,7 +83,7 @@ The `execute` flag determines whether the module is going to be loaded and execu
 
 You are welcome to put any other key-value pairs within the dictionary, and they will be neglected. In larger projects, it is recommended that the owner of the module be specified, and also a short description of the module. 
 
-## Example of a simple module: `module1`
+## Example of a simple module: [`module1`](../blob/master/src/modules/module1)
 
 A stripped-down version of the code for `module1` is shown. 
 
