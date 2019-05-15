@@ -16,7 +16,7 @@ Logging is an essential feature of long-running programs. This abstraction comes
 
 The logging module will allow you too preconfigure logs so that they can either go to the standard output, or to an auto-generated log file, or to a preconfigured [logstash](https://www.elastic.co/products/logstash) server which can later be organized through the [ELK stack](https://www.elastic.co/).
 
-In its default configuration, it is going to save logs into a newly generated log file within the `src\logs` folder. 
+In its default configuration, it is going to save logs into a newly generated log file within the [`src\logs`](../blob/master/src/logs) folder. 
 
 Details of the configuration may be found [here](./Logging-Configuration).
 
@@ -45,7 +45,7 @@ For calling this function, simply call it like `simpleTestFunction(4, 3)`. You d
 
 ### 1.3. Checking Logs
 
-In its most basic configuration, logs are generated within log files within the `src/logs` folder in the with filenames generated from the timestamp in the format `YYYY-mm-dd--HH-MM-SS.log`. Hence, the log for the last run will correspond to the latest date. You can always get this file with `ls logs/*.log 2> /dev/null | sort | tail -n1`, and `cat` this file. Alternatively, within the `src` folder, type `make checkLog`. This will `cat` the contents of the latest log file, from which you can `grep` meaningful items. 
+In its most basic configuration, logs are generated within log files within the [`src/logs`](../blob/master/src/logs) folder in the with filenames generated from the timestamp in the format `YYYY-mm-dd--HH-MM-SS.log`. Hence, the log for the last run will correspond to the latest date. You can always get this file with `ls logs/*.log 2> /dev/null | sort | tail -n1`, and `cat` this file. Alternatively, within the `src` folder, type `make checkLog`. This will `cat` the contents of the latest log file, from which you can `grep` meaningful items. 
 
 ## 2. Unit Testing
 
