@@ -85,7 +85,7 @@ You are welcome to put any other key-value pairs within the dictionary, and they
 
 ## Example of a simple module: [`module1`](../blob/master/src/modules/module1)
 
-A stripped-down version of the code for `module1` is shown. 
+A stripped-down version of the code for [`module1.py`](../blob/master/src/modules/module1/module1.py) is shown. 
 
 ```python
 from logs import logDecorator as lD 
@@ -110,11 +110,10 @@ def main(logger, resultsDict):
     return
 ```
 
-Note that this function has a `main()` function that is called when the module is executed. It has access to a dictionary that parses various command line arguments and passes it inside the module as `resultsDict`. In this particular moodule, the `main()` function calls a single function. However, in a more realistic situation, the module will be used for completing a more meaningful task, such as downloading data, doing some form if ETL, etc.
+Note that this function has a [`main()`](../blob/31720d7f6fead7d918711e51f95776565b125832/src/modules/module1/module1.py#L25) function that is called when the module is executed. It has access to a dictionary that parses various command line arguments and passes it inside the module as `resultsDict`. In this particular moodule, the [`main()`](../blob/31720d7f6fead7d918711e51f95776565b125832/src/modules/module1/module1.py#L25) function calls a single function. However, in a more realistic situation, the module will be used for completing a more meaningful task, such as downloading data, doing some form if ETL, etc.
 
-## Executing `module1`:
-
-`module1` comes prepackaged with the project structure so that one can simply activate the virtual environment, turn on `module1` and run `module1`. To do this, first make sure that the `execute` is set to `true` for `module1` within the `config\modules.json` file. Then, turn on the virtual environment for the project (see [here](Software-Engineering-abstraction) for details), change to the `src` folder, and type `make run`.
+## Executing [`module1`](../blob/master/src/modules/module1):
+[`module1`](../blob/master/src/modules/module1) comes prepackaged with the project structure so that one can simply activate the virtual environment, turn on `module1` and run `module1`. To do this, first make sure that the `execute` is set to `true` for `module1` within the [`config\modules.json`][`module1`](../blob/master/config/config.json) file. Then, turn on the virtual environment for the project (see [here](Software-Engineering-abstraction) for details), change to the `src` folder, and type `make run`.
 
 You should see the following result:
 
