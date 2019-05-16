@@ -26,7 +26,7 @@ OpenAI Gym is the default set of environments that can be used for training your
 
 A description of the [OpenAI Gym](https://gym.openai.com/) environment, and how to use it is shown in this [Notebook](../blob/master/notebooks/Environments%20-%20OpenAI.ipynb).
 
-The [`envGym`](../blob/master/src/lib/envs/envGym.py) utility allows one to generate a simple wrapper which will allow the user to use the OpenGym AI in a meaningful manner. A notebook describing its action is shown in this [Notebook](../blob/master/notebooks/Environments%20-%20envGym.ipynb)
+The [`envGym`](../blob/master/src/lib/envs/envGym.py) utility allows one to generate a simple wrapper which will allow the user to use the OpenGym AI in a meaningful manner. A notebook describing its action is shown in this [Notebook](../blob/master/notebooks/Environments%20-%20envGym.Env.ipynb)
 
 ## Unity
 
