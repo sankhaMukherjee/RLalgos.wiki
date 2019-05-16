@@ -1,4 +1,4 @@
-[Home](./wiki)
+[Home](./)
 <hr>
 
 There are many ways of contributing. Contributions are greatly appreciated. 
