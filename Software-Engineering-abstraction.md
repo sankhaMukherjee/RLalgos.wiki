@@ -1,3 +1,5 @@
+[Home](./) | [Structure of the repo](./Structure-of-the-repo)
+<hr>
 
 Software Engineering comprises of a number of standard methods that allow you to write reliable code. Typically there are four main aspects of software engineering that will be covered here:
 
