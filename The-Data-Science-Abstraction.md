@@ -1,3 +1,6 @@
+[Home](./) | [Structure of the repo](./Structure-of-the-repo)
+<hr>
+
 ## Overview
 
 The function form is what empowers the user in generating various tests, and deploying them quickly. The most important of the functional forms revolves around the idea of `modules`. These are *functionally independent* units of code that should be executed at any one time. Examples of such functional abstractions are:
