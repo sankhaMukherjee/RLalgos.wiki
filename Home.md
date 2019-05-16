@@ -9,7 +9,7 @@ The reinforcement algorithm repository consists of a number of different items t
     2. Memory Buffers
     3. Agents
     4. Testing Modules
-3. Generating the API reference
+3. [Generating the API reference](./Generating-the-API-Reference)
 4. [Contributing](./Contributing)
 
 Remember that this is a work in progress and something that I do in my spare time. I make updates as and when I find time away form my other activities. If there are things that you would like to see implemented, please let me know by opening an issue.
