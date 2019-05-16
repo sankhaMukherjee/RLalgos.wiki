@@ -1,3 +1,6 @@
+[Home](wiki)
+<hr>
+
 There are many ways of contributing. Contributions are greatly appreciated. 
 
 If you feel intimidated at contributing towards this project, you can consider editing these Wiki pages to begin with. These don't require any programming knowledge, and will take the fear of contributing to another repository out immediately. 
