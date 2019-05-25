@@ -1,3 +1,6 @@
+[Home](./)
+<hr>
+
 A memory (or replay) buffer is something that allows experience replay. This buffer is able to save experiences in the form of memory, which would then be able to be used for replay. This allows different algorithms to learn form earlier experiences rather than just the single experience that is offered at the moment. 
 
 Memory buffers available:
