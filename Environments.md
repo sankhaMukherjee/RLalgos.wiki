@@ -31,7 +31,7 @@ The [`envGym`](../blob/master/src/lib/envs/envGym.py) utility contains a number 
 | Class Name | API | Tutorial         | Description |
 |------------|-----|------------------|-------------|
 | [`Env()`](../blob/a334a3c87e862dfaab3a97fea113709bbf7c9873/src/lib/envs/envGym.py#L6) | [API](https://sankhamukherjee.github.io/RLalgos/lib.envs.html#lib.envs.envGym.Env) | [Tutorial](../blob/master/notebooks/Environments%20-%20envGym.Env.ipynb) | Allows users to play a simple game. It does not care about the shape of the state. The current state is simply the current observation. It is up to the user to parse the input in any way the user deems fit. |
-|[`Env1D()`](../blob/a334a3c87e862dfaab3a97fea113709bbf7c9873/src/lib/envs/envGym.py#L203) | [API](https://sankhamukherjee.github.io/RLalgos/lib.envs.html#lib.envs.envGym.Env1D) | [Tutorial](../blob/master/notebooks/Environments%20-%20envGym.Env1D.ipynb) | allows users to play a simple game where the states are 1D vectors. A state is defined as the concatenation of the previous `N` observations, where `N` is a supplied parameter. |
+|[`Env1D()`](../blob/a334a3c87e862dfaab3a97fea113709bbf7c9873/src/lib/envs/envGym.py#L203) | [API](https://sankhamukherjee.github.io/RLalgos/lib.envs.html#lib.envs.envGym.Env1D) | [Tutorial](Tutorial_Env1D) | allows users to play a simple game where the states are 1D vectors. A state is defined as the concatenation of the previous `N` observations, where `N` is a supplied parameter. |
 
 
 
