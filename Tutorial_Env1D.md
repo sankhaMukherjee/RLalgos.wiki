@@ -183,7 +183,8 @@ with envGym.Env1D(name, N=2, showEnv=False) as env:
              5,   0,   0, 186, 214, 117, 246, 219, 242], dtype=uint8), False)]
 
 
-​    
+
+```​    
 ​    Taking the second step
 ​    
         state     : 
@@ -220,7 +221,7 @@ with envGym.Env1D(name, N=2, showEnv=False) as env:
      117 246 219 242]
         action    : 2
         done      : False
-
+```
 
 
 ### 1.3.1. Let us play an entire episode
