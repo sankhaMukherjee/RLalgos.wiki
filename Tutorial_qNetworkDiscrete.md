@@ -1,14 +1,12 @@
-
-# `qNetworkDiscrete`
-
-This network is a simple sequential network that takes a 1D vector and is able to learn a multi-valued function. This is useful and can act as a discrete Q-Network because, one can think of it as something that takes a 1D state, and returns a Q-value, one for each discrete action. So, lets see this in action:
-
-
 ```python
 cd ../src
 ```
 
     /home/sankha/Documents/programs/ML/RLalgos/src
+
+# `qNetworkDiscrete`
+
+This network is a simple sequential network that takes a 1D vector and is able to learn a multi-valued function. This is useful and can act as a discrete Q-Network because, one can think of it as something that takes a 1D state, and returns a Q-value, one for each discrete action. So, lets see this in action:
 
 
 
