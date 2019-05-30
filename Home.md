@@ -8,6 +8,7 @@ The reinforcement algorithm repository consists of a number of different items t
     1. [Environments](./Environments)
     2. [Memory Buffers](./Memory-Buffers)
     3. Agents
+    4. [Utilities](./Utilities)
     4. Testing Modules
 3. [Generating the API reference](./Generating-the-API-Reference)
 4. [Contributing](./Contributing)
