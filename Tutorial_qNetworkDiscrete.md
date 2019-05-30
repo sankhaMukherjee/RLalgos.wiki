@@ -75,5 +75,5 @@ plt.show()
 
 
 
-![png](output_7_2.png)
+![png](https://raw.github.com/sankhaMukherjee/RLalgos/blob/master/notebooks/img/optimization.png)
 
