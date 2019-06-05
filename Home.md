@@ -11,6 +11,7 @@ The reinforcement algorithm repository consists of a number of different items t
     4. [Utilities](./Utilities)
     4. Testing Modules
 3. [Generating the API reference](./Generating-the-API-Reference)
+    [API reference](https://sankhamukherjee.github.io/RLalgos/index.html)
 4. [Contributing](./Contributing)
 
 Remember that this is a work in progress and something that I do in my spare time. I make updates as and when I find time away form my other activities. If there are things that you would like to see implemented, please let me know by opening an issue.
