@@ -1,14 +1,15 @@
 The reinforcement algorithm repository consists of a number of different items that may be used independently of one another. Since there is a plethora of different ideas behind each type of RL algorithms, it is really important that one incorporates all these ideas into smaller manageable sets. This wikipedia will work as both a tutorial as well as something that one can use to get started on using these algorithms in a meaningful manner. 
 
 ## Overview
+
 1. Getting Started
     1. [Installation](./Installation)
     2. [Structure of the repo](./Structure-of-the-repo)
 2. User Guide
     1. [Environments](./Environments)
     2. [Memory Buffers](./Memory-Buffers)
-    3. Agents
-    4. [Utilities](./Utilities)
+    4. [Utilities](./Utilities) (qNetwork, )
+    3. [Agents](./Agents)
     5. Testing Modules
 3. [Generating the API reference](./Generating-the-API-Reference)
     1. [API reference](https://sankhamukherjee.github.io/RLalgos/index.html)
