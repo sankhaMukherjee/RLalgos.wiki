@@ -3,3 +3,5 @@
 For generating the API, type `make doc` in the [`src`](../blob/master/src) folder. This will generate HTML documentation within the `docs/_build/html` folder.
 
 You are highly encouraged to generate proper doc strings for all your code. Please remember to add documentation of new modules and libraries in the `__init__.py` functions within each folder.
+
+The full API reference is present [here](https://sankhamukherjee.github.io/RLalgos/index.html).
