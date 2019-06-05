@@ -9,7 +9,7 @@ The reinforcement algorithm repository consists of a number of different items t
     1. [Environments](./Environments)
     2. [Memory Buffers](./Memory-Buffers)
     4. [Utilities](./Utilities) (qNetwork, )
-    3. [Agents](./Agents)
+    3. [Agents](./Agents) (DQN, Double DQN)
     5. Testing Modules
 3. [Generating the API reference](./Generating-the-API-Reference)
     1. [API reference](https://sankhamukherjee.github.io/RLalgos/index.html)
